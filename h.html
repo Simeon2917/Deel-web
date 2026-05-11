@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="h.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+  <header class="w-100 bg-light py-1">
+    <div class="d-flex align-items-center justify-content-between px-3 py-2">
+
+      <!-- Logo -->
+      <div>
+        <img src="media/Logo_Deel_Black_Transparent_bg_12c9cb1e3a.png" alt="" class="logo">
+      </div>
+
+      <!-- Desktop Nav Links (hidden on mobile) -->
+      <nav class="d-none d-lg-flex gap-4">
+        <a href="#" class="text-dark text-decoration-none">Solutions</a>
+        <a href="#" class="text-dark text-decoration-none">Use cases</a>
+        <a href="#" class="text-dark text-decoration-none">Who we serve</a>
+        <a href="#" class="text-dark text-decoration-none">Resources</a>
+        <a href="#" class="text-dark text-decoration-none">Pricing</a>
+      </nav>
+
+      <!-- Right side: Book a demo + Hamburger -->
+      <div class="d-flex align-items-center gap-2">
+
+        <!-- Book a demo button (always visible) -->
+        <button class="btn rounded-pill py-2 px-3 fw-bold text-bg-dark text-nowrap">
+          Book a demo
+        </button>
+
+        <!-- Hamburger (only visible on mobile/tablet) -->
+        <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+          aria-expanded="false" onclick="this.classList.toggle('active')"
+          style="border: none; box-shadow: none; padding: 4px;">
+
+          <!-- Hamburger lines -->
+          <span class="hamburger-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+
+          <!-- X icon when open -->
+          <span class="close-icon">✕</span>
+
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile dropdown menu -->
+    <div class="collapse" id="navMenu">
+      <div class="d-flex flex-column px-3 pb-3 border-top">
+        <a href="#" class="py-3 text-dark text-decoration-none border-bottom d-flex justify-content-between">
+          Solutions <span>›</span>
+        </a>
+        <a href="#" class="py-3 text-dark text-decoration-none border-bottom d-flex justify-content-between">
+          Use cases <span>›</span>
+        </a>
+        <a href="#" class="py-3 text-dark text-decoration-none border-bottom d-flex justify-content-between">
+          Who we serve <span>›</span>
+        </a>
+        <a href="#" class="py-3 text-dark text-decoration-none border-bottom d-flex justify-content-between">
+          Resources <span>›</span>
+        </a>
+        <a href="#" class="py-3 text-dark text-decoration-none border-bottom d-flex justify-content-between">
+          Pricing <span>›</span>
+        </a>
+        <button class="btn rounded-pill py-2 mt-3 fw-bold text-bg-dark">Log in</button>
+      </div>
+    </div>
+
+  </header>
+  <button class="btn border-2 border-dark">
+    My Button
+  </button>
+
+
+  <header class="w-100  bg-white py-3 position-sticky top-0" style="z-index: 2000;">
+    <div class="container position-relative d-flex align-items-center justify-content-between py-1">
+
+
+      <div class="d-flex align-items-center gap-4 gap-xl-5">
+        <img src="media/logo_revamp_164ddaed0c.svg" alt="" style="cursor: pointer;">
+
+        <nav class="d-none d-xl-flex align-items-center gap-4 m-0 p-0 text-nowrap">
+          <div class="dropdown position-static">
+            <div class="solutions-toggle d-flex align-items-center gap-1 nav-item fw-semibold" data-bs-toggle="dropdown"
+              data-bs-display="static" data-bs-auto-close="outside"
+              style="font-size: 15px; cursor: pointer; padding: 22px 0; margin: -22px 0;">
+              Solutions <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i>
+            </div>
+
+            <!-- Mega Menu Dropdown -->
+            <div class="dropdown-menu shadow-lg rounded-4 p-0 border-0 w-100"
+              style="margin-top: 24px; left: 0; z-index: 1000;">
+              <div class="bg-white rounded-4 overflow-hidden d-flex flex-column" style="border: 1px solid #e5e5e5;">
+
+                <div class="d-flex w-100 flex-grow-1">
+                  <!-- Left Content Block -->
+                  <div class="flex-grow-1 p-5">
+                    <p class="text-muted fw-semibold mb-4 border-bottom pb-3"
+                      style="font-size: 11px; letter-spacing: 1px;">WHAT WE OFFER</p>
+
+                    <!-- Top Grid -->
+                    <div class="row g-4 mb-4 border-bottom pb-4">
+                      <!-- Item 1 -->
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div class="bbb rounded d-flex align-items-center justify-content-center"
+                            style="width: 40px; height: 40px;">
+                            <img src="media/monetization_on_fbfd76b291.svg" alt="Icon" width="20">
+                          </div>
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Deel
+                              Payroll</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Pay teams
+                              locally or globally</p>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- Item 2 -->
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div class="bbb rounded d-flex align-items-center justify-content-center"
+                            style="width: 40px; height: 40px;">
+                            <img src="media/recent_actors_70c9da4cc9.svg" alt="Icon" width="20">
+                          </div>
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Deel
+                              HR</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Plan &
+                              manage teams</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div class="bbb rounded d-flex align-items-center justify-content-center"
+                            style="width: 40px; height: 40px;">
+                            <img src="media/dvr_8332b33b7d.svg" alt="Icon" width="20">
+                          </div>
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Deel
+                              IT</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Manage
+                              devices and access</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div class="bbb rounded d-flex align-items-center justify-content-center"
+                            style="width: 40px; height: 40px;">
+                            <img src="media/stars_15b0b9085a.svg" alt="Icon" width="20">
+                          </div>
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Deel
+                              Benefit</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">offer
+                              benefit worldwide</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div class="bbb rounded d-flex align-items-center justify-content-center"
+                            style="width: 40px; height: 40px;">
+                            <img src="media/group_6b4e265767.svg" alt="Icon" width="20">
+                          </div>
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Deel
+                              Hire</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Hire anyone,
+                              anywhere</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div class="bbb rounded d-flex align-items-center justify-content-center"
+                            style="width: 40px; height: 40px;">
+                            <img src="media/explore_0222f8048d.svg" alt="Icon" width="20">
+                          </div>
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Deel
+                              Mobility</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Manage Visas
+                              & Relocation</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div class="bbb rounded d-flex align-items-center justify-content-center"
+                            style="width: 40px; height: 40px;">
+                            <img src="media/settings_ethernet_4a5250d7ad.svg" alt="Icon" width="20">
+                          </div>
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Deel
+                              embedded</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Embedded
+                              deal in your platform</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div class="bbb rounded d-flex align-items-center justify-content-center"
+                            style="width: 40px; height: 40px;">
+                            <img src="media/layers_1638a84dbd.svg" alt="Icon" width="20">
+                          </div>
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Deel
+                              services</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Run global
+                              operation smoothly</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <hr class="my-4 border-light">
+
+
+                    <!-- Bottom Grid -->
+                    <div class="row g-3">
+                      <!-- Item 1 -->
+                      <div class="col-6">
+                        <div class="bottom-hover-item p-3 rounded-3 d-flex align-items-center justify-content-between"
+                          style="cursor: pointer;">
+                          <div>
+                            <h6 class="fw-bold text-dark mb-1" style="font-size: 14px;">
+                              Employer of Record</h6>
+                            <p class="text-muted mb-0" style="font-size: 12px;">Hire and pay
+                              teams globally</p>
+                          </div>
+                          <img src="media/eor_2x_4e34374eb0.webp" alt="Icons"
+                            style="height: 45px; width: auto; object-fit: contain;">
+                        </div>
+                      </div>
+                      <!-- Item 2 -->
+                      <div class="col-6">
+                        <div class="bottom-hover-item p-3 rounded-3 d-flex align-items-center justify-content-between"
+                          style="cursor: pointer;">
+                          <div>
+                            <h6 class="fw-bold text-dark mb-1" style="font-size: 14px;">AI
+                              Workforce</h6>
+                            <p class="text-muted mb-0" style="font-size: 12px;">Run agents
+                              that work with you</p>
+                          </div>
+
+                          <img src="media/ai_workforce_3x_7d80b60aae.webp" alt=""
+                            style="height: 45px; width: auto; object-fit: contain;">
+                        </div>
+                      </div>
+                      <!-- Item 3 -->
+                      <div class="col-6">
+                        <div class="bottom-hover-item p-3 rounded-3 d-flex align-items-center justify-content-between"
+                          style="cursor: pointer;">
+                          <div>
+                            <h6 class="fw-bold text-dark mb-1" style="font-size: 14px;">Hire
+                              Contractors</h6>
+                            <p class="text-muted mb-0" style="font-size: 12px;">Simplify
+                              global contractor hiring</p>
+                          </div>
+
+                          <img src="media/contractors_2x_a75d12cf35.webp" alt=""
+                            style="height: 45px; width: auto; object-fit: contain;">
+                        </div>
+                      </div>
+                      <!-- Item 4 -->
+                      <div class="col-6">
+                        <div class="bottom-hover-item p-3 rounded-3 d-flex align-items-center justify-content-between"
+                          style="cursor: pointer;">
+                          <div>
+                            <h6 class="fw-bold text-dark mb-1" style="font-size: 14px;">
+                              Integrations</h6>
+                            <p class="text-muted mb-0" style="font-size: 12px;">Connect to
+                              your favorite systems</p>
+                          </div>
+
+                          <img src="media/integrations_2340039274.webp" alt=""
+                            style="height: 45px; width: auto; object-fit: contain;">
+                        </div>
+                      </div>
+                      <!-- Item 5 -->
+                      <div class="col-6">
+                        <div class="bottom-hover-item p-3 rounded-3 d-flex align-items-center justify-content-between"
+                          style="cursor: pointer;">
+                          <div>
+                            <h6 class="fw-bold text-dark mb-1" style="font-size: 14px;">Deel
+                              API</h6>
+                            <p class="text-muted mb-0" style="font-size: 12px;">APIs that
+                              fuel custom workflows</p>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- Item 6 -->
+                      <div class="col-6">
+                        <div class="bottom-hover-item p-3 rounded-3 d-flex align-items-center justify-content-between"
+                          style="cursor: pointer;">
+                          <div>
+                            <h6 class="fw-bold text-dark mb-1" style="font-size: 14px;">Deel
+                              Contractor of Record</h6>
+                            <p class="text-muted mb-0" style="font-size: 12px;">Avoid
+                              misclassification risks</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Right Image Block -->
+                  <div class="position-relative flex-shrink-0" style="width: 400px; background-color: #121214;">
+
+                    <img src="media/Solutions_Image_1fe3692ef5_348057f282.webp" alt="Feature Image"
+                      style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; position: absolute; top: 0; left: 0;">
+
+                    <div class="position-absolute bottom-0 start-0 w-100 p-5"
+                      style="background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);">
+                      <h6 class="text-white fw-bold mb-1" style="font-size: 15px;">Deel Payroll
+                        Overview <i class="fa-solid fa-arrow-right ms-1"></i></h6>
+                      <p class="text-white-50 mb-0" style="font-size: 13px;">Keep all global work
+                        in sync</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Footer Links -->
+                <div class="first d-flex align-items-center justify-content-between px-5 py-4 w-100 border-top">
+                  <div class="d-flex gap-3" style="font-size: 14px; font-weight: 600;">
+                    <span style="cursor: pointer;">Book a demo</span>
+                    <span style="cursor: pointer; border-left: 1px solid #050505; padding-left: 16px;">Compare
+                      Deel</span>
+                    <span style="cursor: pointer; border-left: 1px solid #0b0b0b; padding-left: 16px;">Help
+                      center</span>
+                  </div>
+                  <span class="text-dark fw-semibold" style="font-size: 14px; cursor: pointer;"><i
+                      class="fa-solid fa-xmark"></i> Close</span>
+                </div>
+
+              </div>
+            </div>
+          </div>
+          <!--second nav-->
+          <div class="dropdown position-static">
+            <div class="solutions-toggle d-flex align-items-center gap-1 nav-item fw-semibold" data-bs-toggle="dropdown"
+              data-bs-display="static" data-bs-auto-close="outside"
+              style="font-size: 15px; cursor: pointer; padding: 22px 0; margin: -22px 0;">
+              Use cases <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i>
+            </div>
+
+            <div class="dropdown-menu shadow-lg rounded-4 p-0 border-0 w-100"
+              style="margin-top: 24px; left: 0; z-index: 1000; min-height: 200px;">
+              <div class="bg-white rounded-4 overflow-hidden d-flex flex-column" style="border: 1px solid #e5e5e5;">
+
+                <div class="d-flex w-100 flex-grow-1">
+                  <!-- Left Side Wrapper -->
+                  <div class="flex-grow-1 p-5" style="padding-bottom: 12rem !important;">
+                    <p class="text-muted fw-semibold mb-4 border-bottom pb-3"
+                      style="font-size: 11px; letter-spacing: 1px; text-transform: uppercase;">How
+                      we help</p>
+
+                    <div class="row g-4 mb-4">
+                      <!--Item 1 second-->
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Hire
+                              anywhere</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Hire
+                              globally, fast and compliant</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Run
+                              payroll globally</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Pay global
+                              teams from one platform</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Run
+                              payroll locally</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Process
+                              self-serve local payroll</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">
+                              Manage a global team</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Centralize
+                              HR for global teams</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">
+                              Elevate team performance</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Run goals,
+                              reviews, and development</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">
+                              Manage benefits across borders</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Offer
+                              compliant benefits worldwide</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Ship
+                              devices</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Equip global
+                              teams with devices</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Run
+                              global IT operations</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Standardize
+                              IT ops worldwide</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Set
+                              up & manage entity</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Set up
+                              entities without the hassle</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-6">
+                        <div class="nav-hover-item d-flex gap-3 align-items-start p-2 rounded-3"
+                          style="cursor: pointer; margin: -8px;">
+                          <div>
+                            <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">
+                              Improve worker experience</h6>
+                            <p class="text-muted mb-0" style="font-size: 13px;">Support
+                              every worker in one place</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!--sec img-->
+                  <div class="position-relative flex-shrink-0" style="width: 400px; background-color: #121214;">
+                    <img src="media/Use_Case_Image_b6c6429888_e790cb6ebb (1).webp" alt="Feature Image"
+                      style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; position: absolute; top: 0; left: 0;">
+
+                    <div class="position-absolute bottom-0 start-0 w-100 p-5"
+                      style="background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);">
+                      <h6 class="text-white fw-bold mb-0" style="font-size: 15px;">Customer
+                        Stories <i class="fa-solid fa-arrow-right ms-1"></i></h6>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="first d-flex align-items-center justify-content-between px-5 py-4 w-100 border-top">
+                  <div class="d-flex gap-3" style="font-size: 14px; font-weight: 600;">
+                    <span style="cursor: pointer;">Book a demo</span>
+                    <span style="cursor: pointer; border-left: 1px solid #121212; padding-left: 16px;">Compare
+                      Deel</span>
+                    <span style="cursor: pointer; border-left: 1px solid #000000; padding-left: 16px;">Help
+                      center</span>
+                  </div>
+                  <span class="text-dark fw-semibold" style="font-size: 14px; cursor: pointer;"><i
+                      class="fa-solid fa-xmark"></i> Close</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--Third nav-->
+          <div class="dropdown position-static">
+            <div class="solutions-toggle d-flex align-items-center gap-1 nav-item fw-semibold" data-bs-toggle="dropdown"
+              data-bs-display="static" data-bs-auto-close="outside"
+              style="font-size: 15px; cursor: pointer; padding: 22px 0;margin: -22px 0;">
+              Who we serve <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i>
+            </div>
+
+            <div class="dropdown-menu shadow-lg rounded-4 p-0 border-0 w-100"
+              style="margin-top: 24px; left: 0; z-index: 1000; min-height: 200px;">
+              <div class="bg-white rounded-4 overflow-hidden d-flex flex-column" style="border: 1px solid #e5e5e5;">
+                <div class="w-100 p-5">
+                  <div class="row w-100 m-0">
+                    <!-- Column 1: By Business Size -->
+                    <section class="col-3 px-3">
+                      <p class="text-muted fw-semibold mb-4 border-bottom pb-3"
+                        style="font-size: 11px; letter-spacing: 1px; text-transform: uppercase;">
+                        By Business Size</p>
+
+                      <div class="nav-hover-item p-2 rounded-3 mb-2" style="cursor: pointer; margin: -8px;">
+                        <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Startups
+                        </h6>
+                        <p class="text-muted mb-0" style="font-size: 13px;">Fast payroll and
+                          hiring for founders</p>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-2" style="cursor: pointer; margin: -8px;">
+                        <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Mid-Market
+                        </h6>
+                        <p class="text-muted mb-0" style="font-size: 13px;">One global workforce
+                          platform</p>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-0" style="cursor: pointer; margin: -8px;">
+                        <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Enterprise
+                        </h6>
+                        <p class="text-muted mb-0" style="font-size: 13px;">Global support, on
+                          your terms</p>
+                      </div>
+                    </section>
+
+
+                    <section class="col-3 px-3">
+                      <p class="text-muted fw-semibold mb-4 border-bottom pb-3"
+                        style="font-size: 11px; letter-spacing: 1px; text-transform: uppercase;">
+                        By Teams</p>
+
+                      <div class="nav-hover-item p-2 rounded-3 mb-2" style="cursor: pointer; margin: -8px;">
+                        <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">HR teams
+                        </h6>
+                        <p class="text-muted mb-0" style="font-size: 13px;">Onboard and manage
+                          global teams</p>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-2" style="cursor: pointer; margin: -8px;">
+                        <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Finance
+                          teams</h6>
+                        <p class="text-muted mb-0" style="font-size: 13px;">Cut costs on global
+                          payroll</p>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-2" style="cursor: pointer; margin: -8px;">
+                        <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">Legal teams
+                        </h6>
+                        <p class="text-muted mb-0" style="font-size: 13px;">Stay compliant
+                          across countries</p>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-0" style="cursor: pointer; margin: -8px;">
+                        <h6 class="mb-1 fw-bold text-dark" style="font-size: 15px;">IT teams
+                        </h6>
+                        <p class="text-muted mb-0" style="font-size: 13px;">Manage devices and
+                          access</p>
+                      </div>
+                    </section>
+
+                    <section class="col-3 px-3">
+                      <p class="text-muted fw-semibold mb-4 border-bottom pb-3"
+                        style="font-size: 11px; letter-spacing: 1px; text-transform: uppercase;">
+                        By Industry</p>
+
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Crypto</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Fintech</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Advertising
+                        </h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">AI</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">BPO</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Gaming</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">IT</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Oil & Gas
+                        </h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1 d-flex align-items-center justify-content-between"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">All
+                          industries <span class="badge text-dark rounded-pill px-2"
+                            style="background-color: #fce886; font-size: 11px;">11</span>
+                        </h6>
+                      </div>
+                    </section>
+
+
+                    <section class="col-3 px-3">
+                      <p class="text-muted fw-semibold mb-4 border-bottom pb-3"
+                        style="font-size: 11px; letter-spacing: 1px; text-transform: uppercase;">
+                        Partners</p>
+
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Venture
+                          Capital</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Private
+                          Equity</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Benefit
+                          Brokers</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Accounting
+                        </h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Technology
+                        </h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">System
+                          Integrators</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Professional
+                          Services</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Affiliates
+                        </h6>
+                      </div>
+                    </section>
+                  </div>
+                </div>
+
+                <div class="first d-flex align-items-center justify-content-between px-5 py-4 w-100 border-top">
+                  <div class="d-flex gap-3" style="font-size: 14px; font-weight: 600;">
+                    <span style="cursor: pointer;">Book a demo</span>
+                    <span style="cursor: pointer; border-left: 1px solid #040404; padding-left: 16px;">Compare
+                      Deel</span>
+                    <span style="cursor: pointer; border-left: 1px solid #121212; padding-left: 16px;">Help
+                      center</span>
+                  </div>
+                  <span class="text-dark fw-semibold" style="font-size: 14px; cursor: pointer;"><i
+                      class="fa-solid fa-xmark"></i> Close</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--last nav-->
+          <div class="dropdown position-static">
+            <div class="solutions-toggle d-flex align-items-center gap-1 nav-item fw-semibold" data-bs-toggle="dropdown"
+              data-bs-auto-close="outside" data-bs-display="static"
+              style="font-size: 15px; cursor: pointer; padding: 22px 0; margin: -22px 0;">
+              Resources <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i>
+            </div>
+
+            <div class="dropdown-menu shadow-lg rounded-4 p-0 border-0 w-100"
+              style="margin-top: 24px; left: 0; z-index: 1000; min-height: 200px;">
+              <div class="bg-white rounded-4 overflow-hidden d-flex flex-column" style="border: 1px solid #e5e5e5;">
+                <div class="w-100 p-5">
+                  <div class="row w-100 m-0">
+
+                    <section class="col-4 px-3">
+                      <p class="text-muted fw-semibold mb-4 border-bottom pb-3"
+                        style="font-size: 11px; letter-spacing: 1px; text-transform: uppercase;">
+                        Learn & Connect</p>
+
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Blog</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Deel
+                          Resource Hub</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Events and
+                          webinars</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Global
+                          hiring guides</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Help center
+                        </h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Partner
+                          program</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1 d-flex align-items-center justify-content-between"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Careers
+                          <span class="badge text-dark rounded-pill px-2"
+                            style="background-color: #fce886; font-size: 11px;">200+</span>
+                        </h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Deel Works
+                        </h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Deel Academy
+                        </h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Press</h6>
+                      </div>
+                    </section>
+
+                    <section class="col-4 px-3">
+                      <p class="text-muted fw-semibold mb-4 border-bottom pb-3"
+                        style="font-size: 11px; letter-spacing: 1px; text-transform: uppercase;">
+                        The Deel Advantage</p>
+
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Compare Deel
+                        </h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Unmatched
+                          security</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Continuous
+                          Compliance</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Customer
+                          stories</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Owned
+                          infrastructure</h6>
+                      </div>
+                    </section>
+
+                    <section class="col-4 px-3">
+                      <p class="text-muted fw-semibold mb-4 border-bottom pb-3"
+                        style="font-size: 11px; letter-spacing: 1px; text-transform: uppercase;">
+                        Tools</p>
+
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Job
+                          description templates</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Global
+                          Hiring Toolkit</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Global work
+                          glossary</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">
+                          Misclassification Quiz</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">Global
+                          Employment Comparison</h6>
+                      </div>
+                      <div class="nav-hover-item p-2 rounded-3 mb-1 d-flex align-items-center justify-content-between"
+                        style="cursor: pointer; margin-left: -8px; margin-right: -8px;">
+                        <h6 class="fw-bold text-dark mb-0" style="font-size: 14px;">All tools
+                          <span class="badge text-dark rounded-pill px-2"
+                            style="background-color: #fce886; font-size: 11px;">11</span>
+                        </h6>
+                      </div>
+                    </section>
+
+                  </div>
+                </div>
+
+                <div class="first d-flex align-items-center justify-content-between px-5 py-4 w-100 border-top">
+                  <div class="d-flex gap-3" style="font-size: 14px; font-weight: 600;">
+                    <span style="cursor: pointer;">Book a demo</span>
+                    <span style="cursor: pointer; border-left: 1px solid #151313; padding-left: 16px;">Compare
+                      Deel</span>
+                    <span style="cursor: pointer; border-left: 1px solid #080808; padding-left: 16px;">Help
+                      center</span>
+                  </div>
+                  <span class="text-dark fw-semibold" style="font-size: 14px; cursor: pointer;"><i
+                      class="fa-solid fa-xmark"></i> Close</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div class="nav-item fw-semibold" style="font-size: 15px; cursor: pointer;">
+            Pricing
+          </div>
+        </nav>
+      </div>
+
+
+      <div class="d-flex align-items-center gap-3">
+        <div class="dropdown">
+          <div class="d-none d-lg-flex align-items-center gap-2 fw-medium lang-hover" data-bs-toggle="dropdown"
+            style="font-size: 15px; cursor: pointer; padding: 6px 12px; border-radius: 20px; margin-right: 4px;">
+            <div class="position-relative" style="width: 24px; height: 24px;">
+              <img src="media/black-globe.abc6410e.svg" alt="Globe" width="18" class="position-absolute"
+                style="bottom: 0; right: 0;">
+              <img src="media/united-states.svg" alt="US Flag" width="14" class="position-absolute"
+                style="top: 0; left: 0; border-radius: 50%; border: 1px solid white; z-index: 1;">
+            </div>
+            <span>EN</span>
+          </div>
+
+          <div class="dropdown-menu dropdown-menu-start rounded-4 shadow-lg border-0 p-0"
+            style="margin-top: 15px; width: 270px; z-index: 1000;">
+            <div class="bg-white rounded-4 overflow-auto py-2" style="max-height: 380px; border: 1px solid #e5e5e5;">
+
+              <a class="dropdown-item d-flex align-items-center justify-content-between py-2 px-4 bg-light" href="#"
+                style="font-size: 13px;">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="media/united-states.svg" width="16" height="16" class="rounded-circle"
+                    style="object-fit: cover;" alt="US">
+                  <div>
+                    <span class="fw-bold text-dark">United States</span> <span class="text-muted">-
+                      English</span>
+                  </div>
+                </div>
+                <i class="fa-solid fa-check text-dark" style="width: 20px;"></i>
+              </a>
+
+              <a class="dropdown-item d-flex align-items-center justify-content-between py-2 px-4" href="#"
+                style="font-size: 13px;">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="media/france.svg" width="16" height="16" class="rounded-circle" style="object-fit: cover;"
+                    alt="France">
+                  <div>
+                    <span class="fw-bold text-dark">France</span> <span class="text-muted">-
+                      Français</span>
+                  </div>
+                </div>
+              </a>
+
+              <a class="dropdown-item d-flex align-items-center justify-content-between py-2 px-4" href="#"
+                style="font-size: 13px;">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="media/germany.svg" width="16" height="16" class="rounded-circle" style="object-fit: cover;"
+                    alt="Germany">
+                  <div>
+                    <span class="fw-bold text-dark">Deutschland</span> <span class="text-muted">-
+                      Deutsch</span>
+                  </div>
+                </div>
+              </a>
+
+              <a class="dropdown-item d-flex align-items-center justify-content-between py-2 px-4" href="#"
+                style="font-size: 13px;">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="media/globe-flag.423e2800.svg" width="16" height="16" class="rounded-circle"
+                    style="object-fit: cover;" alt="Latina">
+                  <div>
+                    <span class="fw-bold text-dark">América Latina</span> <span class="text-muted">-
+                      Español</span>
+                  </div>
+                </div>
+              </a>
+
+              <a class="dropdown-item d-flex align-items-center justify-content-between py-2 px-4" href="#"
+                style="font-size: 13px;">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="media/brazil.svg" width="16" height="16" class="rounded-circle" style="object-fit: cover;"
+                    alt="Brazil">
+                  <div>
+                    <span class="fw-bold text-dark">Brasil</span> <span class="text-muted">-
+                      Português</span>
+                  </div>
+                </div>
+              </a>
+
+              <a class="dropdown-item d-flex align-items-center justify-content-between py-2 px-4" href="#"
+                style="font-size: 13px;">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="media/japan.svg" width="16" height="16" class="rounded-circle" style="object-fit: cover;"
+                    alt="Japan">
+                  <div>
+                    <span class="fw-bold text-dark">日本</span> <span class="text-muted">- 日本語</span>
+                  </div>
+                </div>
+              </a>
+
+              <a class="dropdown-item d-flex align-items-center justify-content-between py-2 px-4" href="#"
+                style="font-size: 13px;">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="media/netherlands.svg" width="16" height="16" class="rounded-circle"
+                    style="object-fit: cover;" alt="Netherlands">
+                  <div>
+                    <span class="fw-bold text-dark">Nederland</span> <span class="text-muted">-
+                      Nederlands</span>
+                  </div>
+                </div>
+              </a>
+
+              <a class="dropdown-item d-flex align-items-center justify-content-between py-2 px-4" href="#"
+                style="font-size: 13px;">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="media/south-korea.svg" width="16" height="16" class="rounded-circle"
+                    style="object-fit: cover;" alt="South Korea">
+                  <div>
+                    <span class="fw-bold text-dark">대한민국</span> <span class="text-muted">- 한국어 -
+                      대한민국</span>
+                  </div>
+                </div>
+              </a>
+
+              <a class="dropdown-item d-flex align-items-center justify-content-between py-2 px-4" href="#"
+                style="font-size: 13px;">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="media/china.svg" width="16" height="16" class="rounded-circle" style="object-fit: cover;"
+                    alt="China">
+                  <div>
+                    <span class="fw-bold text-dark">中国</span> <span class="text-muted">- 简体中文</span>
+                  </div>
+                </div>
+              </a>
+
+              <a class="dropdown-item d-flex align-items-center justify-content-between py-2 px-4" href="#"
+                style="font-size: 13px;">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="media/taiwan.svg" width="16" height="16" class="rounded-circle" style="object-fit: cover;"
+                    alt="Taiwan">
+                  <div>
+                    <span class="fw-bold text-dark">台灣</span> <span class="text-muted">- 繁體中文
+                      (台灣)</span>
+                  </div>
+                </div>
+              </a>
+
+              <a class="dropdown-item d-flex align-items-center justify-content-between py-2 px-4" href="#"
+                style="font-size: 13px;">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="media/sweden.svg" width="16" height="16" class="rounded-circle" style="object-fit: cover;"
+                    alt="Sweden">
+                  <div>
+                    <span class="fw-bold text-dark">Sverige</span> <span class="text-muted">-
+                      Svenska</span>
+                  </div>
+                </div>
+              </a>
+
+              <a class="dropdown-item d-flex align-items-center justify-content-between py-2 px-4" href="#"
+                style="font-size: 13px;">
+                <div class="d-flex align-items-center gap-3">
+                  <img src="media/denmark.svg" width="16" height="16" class="rounded-circle" style="object-fit: cover;"
+                    alt="Denmark">
+                  <div>
+                    <span class="fw-bold text-dark">Danmark</span> <span class="text-muted">-
+                      Dansk</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <button type="button" class="btn rounded-pill px-3 py-2 fw-semibold login-btn d-none d-md-block"
+          style="font-size: 14px;">Log in</button>
+        <button type="button" class="btn btn-dark rounded-pill px-3 py-2 fw-semibold demo-btn"
+          style="font-size: 14px;">Book a demo</button>
+        <i class="fa-solid fa-bars fs-4 d-xl-none ms-1" style="cursor: pointer;" data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"></i>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Offcanvas Menu -->
+  <div class="offcanvas offcanvas-top" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel"
+    style="height: 550px; background-color: white; z-index: 2050;">
+    <div class="offcanvas-header py-3 px-4 d-flex align-items-center justify-content-between"
+      style="border-bottom: 1px solid #f0f0f0;">
+      <img src="media/logo_revamp_164ddaed0c.svg" alt="Deel Logo" style="height: 28px;">
+      <div class="d-flex align-items-center gap-3">
+        <button type="button" class="btn btn-dark rounded-pill px-3 py-2 fw-semibold" style="font-size: 14px;">Book a
+          demo</button>
+        <button type="button" class="btn rounded-circle d-flex align-items-center justify-content-center p-0"
+          style="width: 40px; height: 40px; border: 0; color: #121214; background: white;" data-bs-dismiss="offcanvas"
+          aria-label="Close">
+          <i class="fa-solid fa-xmark fs-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="offcanvas-body p-0 d-flex flex-column">
+      <!-- Menu Items -->
+      <div class="flex-grow-1 px-4 py-2">
+        <div class="d-flex align-items-center justify-content-between py-3 text-dark fw-bold"
+          style="font-size: 16px; border-bottom: 1px solid #f0f0f0; cursor: pointer;">
+          Solutions <i class="fa-solid fa-chevron-right text-dark" style="font-size: 12px;"></i>
+        </div>
+        <div class="d-flex align-items-center justify-content-between py-3 text-dark fw-bold"
+          style="font-size: 16px; border-bottom: 1px solid #f0f0f0; cursor: pointer;">
+          Use cases <i class="fa-solid fa-chevron-right text-dark" style="font-size: 12px;"></i>
+        </div>
+        <div class="d-flex align-items-center justify-content-between py-3 text-dark fw-bold"
+          style="font-size: 16px; border-bottom: 1px solid #f0f0f0; cursor: pointer;">
+          Who we serve <i class="fa-solid fa-chevron-right text-dark" style="font-size: 12px;"></i>
+        </div>
+        <div class="d-flex align-items-center justify-content-between py-3 text-dark fw-bold"
+          style="font-size: 16px; border-bottom: 1px solid #f0f0f0; cursor: pointer;">
+          Resources <i class="fa-solid fa-chevron-right text-dark" style="font-size: 12px;"></i>
+        </div>
+        <div class="d-flex align-items-center justify-content-between py-3 text-dark fw-bold"
+          style="font-size: 16px; border-bottom: 1px solid #f0f0f0; cursor: pointer;">
+          Pricing
+        </div>
+
+        <button class="btn w-100 rounded-pill mt-4 fw-bold py-2"
+          style="border: 1px solid #d8d8d8; color: #121214; font-size: 15px;">Log in</button>
+      </div>
+
+      <!-- Footer Area -->
+      <div class="px-4 py-3 mt-3" style="background-color: #fef5e6;">
+        <div class="d-flex justify-content-center align-items-center gap-3 fw-bold text-dark mb-2"
+          style="font-size: 12px;">
+          <a href="#" class="text-dark text-decoration-none">Book a demo</a>
+          <div style="width: 1px; height: 12px; background-color: #d8d8d8;"></div>
+          <a href="#" class="text-dark text-decoration-none">Compare Deel</a>
+          <div style="width: 1px; height: 12px; background-color: #d8d8d8;"></div>
+          <a href="#" class="text-dark text-decoration-none">Help center</a>
+        </div>
+        <div class="d-flex justify-content-center align-items-center gap-2 fw-bold text-dark mt-3"
+          style="font-size: 13px;">
+          <div class="position-relative" style="width: 24px; height: 24px;">
+            <img src="media/black-globe.abc6410e.svg" alt="Globe" width="18" class="position-absolute"
+              style="bottom: 0; right: 0;">
+            <img src="media/united-states.svg" alt="US Flag" width="14" class="position-absolute"
+              style="top: 0; left: 0; border-radius: 50%; border: 1px solid white; z-index: 1;">
+          </div>
+          EN
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Dell Speed section -->
+  <section class="py-5 bg-white w-auto">
+    <div class="container text-center">
+      <p class="text-muted text-uppercase fw-bold mb-2" style="font-size: 11px; letter-spacing: 1.5px;">Deel Speed
+      </p>
+      <h2 class="fw-bold mb-5" style="font-size: 25px;">Accomplish more in less time</h2>
+
+
+      <div class="nav speed-nav d-inline-flex flex-nowrap align-items-center bg-white rounded p-1 mb-5"
+        style="gap: 5px; scrollbar-width: none; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%;"
+        role="tablist">
+        <button class="nav-link active flex-shrink-0 d-flex align-items-center gap-2 text-start ps-2 pe-3"
+          id="pills-payroll-tab" data-bs-toggle="pill" data-bs-target="#pills-payroll" type="button" role="tab"
+          aria-selected="true">
+          <div class="icon-box">
+            <img src="media/payroll_92b9e25547.svg" width="16" alt="">
+          </div>
+          <span class="fw-semibold text-nowrap" style="font-size: 14px;">Deel Payroll</span>
+        </button>
+
+        <button class="nav-link flex-shrink-0 d-flex align-items-center gap-2 text-start ps-2 pe-3" id="pills-hr-tab"
+          data-bs-toggle="pill" data-bs-target="#pills-hr" type="button" role="tab" aria-selected="false">
+          <div class="icon-box">
+            <i class="fa-solid fa-chart-simple text-dark"></i>
+          </div>
+          <span class="fw-semibold text-nowrap" style="font-size: 14px;">Deel HR</span>
+        </button>
+
+        <button class="nav-link flex-shrink-0 d-flex align-items-center gap-2 text-start ps-2 pe-3" id="pills-it-tab"
+          data-bs-toggle="pill" data-bs-target="#pills-it" type="button" role="tab" aria-selected="false">
+          <div class="icon-box">
+            <i class="fa-solid fa-laptop text-dark"></i>
+          </div>
+          <span class="fw-semibold text-nowrap" style="font-size: 14px;">Deel IT</span>
+        </button>
+
+        <button class="nav-link flex-shrink-0 d-flex align-items-center gap-2 text-start ps-2 pe-3" id="pills-hire-tab"
+          data-bs-toggle="pill" data-bs-target="#pills-hire" type="button" role="tab" aria-selected="false">
+          <div class="icon-box">
+            <i class="fa-solid fa-user-plus text-dark"></i>
+          </div>
+          <span class="fw-semibold text-nowrap" style="font-size: 14px;">Deel Hire</span>
+        </button>
+      </div>
+
+      <div class="position-relative mx-auto text-start text-md-center" style="max-width: 900px; min-height: 250px;">
+        <div class="position-absolute w-100 d-none d-md-block"
+          style="top: 5px; border-top: 2px dashed #ccc; z-index: 0;"></div>
+
+        <div class="tab-content" id="pills-tabContent">
+          <div class="tab-pane fade show active" id="pills-payroll" role="tabpanel">
+            <!-- Lg Screen -->
+            <div class="d-none d-md-block position-relative w-100 h-100">
+              <div class="mx-auto">
+                <div class="position-absolute rounded-circle bg-secondary"
+                  style="width: 10px; height: 10px; top: 1px; left: 0%; z-index: 1;"></div>
+                <div class="position-absolute rounded-circle bg-secondary"
+                  style="width: 10px; height: 10px; top: 1px; left: 50%; transform: translateX(-50%); z-index: 1;">
+                </div>
+                <div class="position-absolute rounded-circle bg-secondary"
+                  style="width: 10px; height: 10px; top: 1px; left: 100%; transform: translateX(-100%); z-index: 1;">
+                </div>
+              </div>
+
+              <div>
+                <h6 class="position-absolute fw-bold" style="top: 30px; left: 0%; font-size: 18px;">
+                  Today</h6>
+                <h6 class="position-absolute fw-bold"
+                  style="top: 30px; left: 50%; transform: translateX(-50%); font-size: 18px;">Hours
+                  later</h6>
+                <h6 class="position-absolute fw-bold"
+                  style="top: 30px; left: 100%; transform: translateX(-100%); font-size: 18px;">
+                  Tomorrow</h6>
+              </div>
+
+              <div>
+                <div class="position-absolute rounded-4 p-4 d-flex align-items-center text-start"
+                  style="top: 80px; left: 0%; width: 30%; min-height: 120px; background-color: #dcf0ff;">
+                  Set up payroll countries and owners
+                </div>
+                <div
+                  class="position-absolute rounded-4 p-4 d-flex align-items-center justify-content-center text-center"
+                  style="top: 80px; left: 50%; transform: translateX(-50%); width: 30%; min-height: 120px; background-color: #dcf0ff;">
+                  Configure pay rules, approvals, and cutoffs
+                </div>
+                <div
+                  class="position-absolute rounded-4 p-4 d-flex align-items-center justify-content-center text-center"
+                  style="top: 80px; left: 100%; transform: translateX(-100%); width: 30%; min-height: 120px; background-color: #dcf0ff;">
+                  Everyone gets paid on time
+                </div>
+              </div>
+            </div>
+
+            <!-- Deel Speed Mobile Screen -->
+
+            <div class="d-block d-md-none text-start position-relative ms-2 mt-2" style="padding-left: 20px;">
+              <div class="position-absolute h-100"
+                style="left: 4px; top: 8px; border-left: 2px dashed #ccc; z-index: 0;"></div>
+
+              <div class="position-relative mb-4">
+                <div class="position-absolute rounded-circle bg-secondary"
+                  style="width: 10px; height: 10px; left: -21px; top: 6px; z-index: 1;"></div>
+                <h6 class="fw-bold mb-2" style="font-size: 16px;">Today</h6>
+                <div class="rounded-4 p-3 shadow-sm border" style="background-color: #dcf0ff; font-size: 14px;">Set up
+                  payroll countries and
+                  owners</div>
+              </div>
+              <div class="position-relative mb-4">
+                <div class="position-absolute rounded-circle bg-secondary"
+                  style="width: 10px; height: 10px; left: -21px; top: 6px; z-index: 1;"></div>
+                <h6 class="fw-bold mb-2" style="font-size: 16px;">Hours later</h6>
+                <div class="rounded-4 p-3 shadow-sm border" style="background-color: #dcf0ff; font-size: 14px;">
+                  Configure pay rules, approvals,
+                  and cutoffs</div>
+              </div>
+              <div class="position-relative mb-2">
+                <div class="position-absolute rounded-circle bg-secondary"
+                  style="width: 10px; height: 10px; left: -21px; top: 6px; z-index: 1;"></div>
+                <h6 class="fw-bold mb-2" style="font-size: 16px;">Tomorrow</h6>
+                <div class="rounded-4 p-3 shadow-sm border" style="background-color: #dcf0ff; font-size: 14px;">Everyone
+                  gets paid on time</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="pills-hr" role="tabpanel">
+            <!-- Large Screen -->
+            <div class="d-none d-md-block position-relative w-100 h-100">
+              <div>
+                <div class="position-absolute rounded-circle bg-secondary"
+                  style="width: 10px; height: 10px; top: 1px; left: 0%; z-index: 1;"></div>
+                <div class="position-absolute rounded-circle bg-secondary"
+                  style="width: 10px; height: 10px; top: 1px; left: 50%; transform: translateX(-50%); z-index: 1;">
+                </div>
+                <div class="position-absolute rounded-circle bg-secondary"
+                  style="width: 10px; height: 10px; top: 1px; left: 100%; transform: translateX(-100%); z-index: 1;">
+                </div>
+              </div>
+
+
+              <div>
+                <h6 class="position-absolute fw-bold" style="top: 30px; left: 0%; font-size: 18px;">
+                  Today</h6>
+                <h6 class="position-absolute fw-bold"
+                  style="top: 30px; left: 50%; transform: translateX(-50%); font-size: 18px;">Hours
+                  later</h6>
+                <h6 class="position-absolute fw-bold"
+                  style="top: 30px; left: 100%; transform: translateX(-100%); font-size: 18px;">
+                  Tomorrow</h6>
+              </div>
+
+              <div>
+                <div class="position-absolute rounded-4 p-4 d-flex align-items-center text-start"
+                  style="top: 80px; left: 0%; width: 30%; min-height: 120px; background-color: #f5f0d8;">
+                  Sofia is added to your HR system
+                </div>
+
+                <div
+                  class="position-absolute rounded-4 p-4 d-flex align-items-center justify-content-center text-center"
+                  style="top: 80px; left: 50%; transform: translateX(-50%); width: 30%; min-height: 120px; background-color: #f5f0d8;">
+                  Assign and track onboarding tasks
+                </div>
+                <div
+                  class="position-absolute rounded-4 p-4 d-flex align-items-center justify-content-center text-center"
+                  style="top: 80px; left: 100%; transform: translateX(-100%); width: 30%; min-height: 120px; background-color: #f5f0d8;">
+                  Sofia is officially onboarded!
+                </div>
+              </div>
+            </div>
+
+            <!--  DEEL HR Mobile Screen -->
+
+            <div class="d-block d-md-none text-start position-relative ms-2 mt-2" style="padding-left: 20px;">
+              <div class="position-absolute h-100"
+                style="left: 4px; top: 8px; border-left: 2px dashed #ccc; z-index: 0;"></div>
+
+              <div class="position-relative mb-4">
+                <div class="position-absolute rounded-circle bg-secondary"
+                  style="width: 10px; height: 10px; left: -21px; top: 6px; z-index: 1;"></div>
+                <h6 class="fw-bold mb-2" style="font-size: 16px;">Today</h6>
+                <div class="rounded-4 p-3 shadow-sm border" style="background-color: #f5f0d8; font-size: 14px;">Add
+                  employee data</div>
+              </div>
+              <div class="position-relative mb-4">
+                <div class="position-absolute rounded-circle bg-secondary"
+                  style="width: 10px; height: 10px; left: -21px; top: 6px; z-index: 1;"></div>
+                <h6 class="fw-bold mb-2" style="font-size: 16px;">Hours later</h6>
+                <div class="rounded-4 p-3 shadow-sm border" style="background-color: #f5f0d8; font-size: 14px;">Automate
+                  onboarding workflows
+                </div>
+              </div>
+              <div class="position-relative mb-2">
+                <div class="position-absolute rounded-circle bg-secondary"
+                  style="width: 10px; height: 10px; left: -21px; top: 6px; z-index: 1;"></div>
+                <h6 class="fw-bold mb-2" style="font-size: 16px;">Tomorrow</h6>
+                <div class="rounded-4 p-3 shadow-sm border" style="background-color: #f5f0d8; font-size: 14px;">Employee
+                  is fully set up</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="pills-it" role="tabpanel">
+            <!-- Xl Screen -->
+            <div class="d-none d-md-block position-relative w-100" style="height: 220px;">
+
+              <!-- Dashed line -->
+              <div class="position-absolute"
+                style="top: 6px; left: 0; right: 0; height: 0; border-top: 2px dashed #ccc; z-index: 0;"></div>
+
+              <!-- Dot: Today -->
+              <div class="position-absolute rounded-circle bg-white border border-2 border-secondary"
+                style="width: 12px; height: 12px; top: 0px; left: 0%; transform: translateX(-50%); z-index: 1;">
+              </div>
+
+              <!-- Dot: Day 3 -->
+              <div class="position-absolute rounded-circle bg-white border border-2 border-secondary"
+                style="width: 12px; height: 12px; top: 0px; left: 50%; transform: translateX(-50%); z-index: 1;">
+              </div>
+
+              <!-- Dot: Hours later -->
+              <div class="position-absolute rounded-circle bg-white border border-2 border-secondary"
+                style="width: 12px; height: 12px; top: 0px; left: 100%; transform: translateX(-50%); z-index: 1;">
+              </div>
+
+              <!-- Labels -->
+              <h6 class="position-absolute fw-bold" style="top: 22px; left: 0%; font-size: 18px;">Today</h6>
+              <h6 class="position-absolute fw-bold"
+                style="top: 22px; left: 50%; transform: translateX(-50%); font-size: 18px;">Day 3</h6>
+              <h6 class="position-absolute fw-bold"
+                style="top: 22px; left: 100%; transform: translateX(-100%); font-size: 18px;">Hours later</h6>
+
+              <!-- Cards -->
+              <div class="position-absolute rounded-4 p-4 d-flex align-items-center text-start"
+                style="top: 80px; left: 0%; width: 30%; min-height: 120px; background-color: #f3f0ff;">
+                Choose a laptop for Sofia
+              </div>
+              <div class="position-absolute rounded-4 p-4 d-flex align-items-center justify-content-center text-center"
+                style="top: 80px; left: 50%; transform: translateX(-50%); width: 30%; min-height: 120px; background-color: #f3f0ff;">
+                Deel ships equipment to Spain
+              </div>
+              <div class="position-absolute rounded-4 p-4 d-flex align-items-center justify-content-center text-center"
+                style="top: 80px; left: 100%; transform: translateX(-100%); width: 30%; min-height: 120px; background-color: #f3f0ff;">
+                Sofia is ready for her first day
+              </div>
+
+            </div>
+          </div>
+
+          <!-- DEEL IT Mobile Screen -->
+
+          <div class="d-block d-md-none text-start position-relative ms-2 mt-2" style="padding-left: 20px;">
+            <div class="position-absolute h-100" style="left: 4px; top: 8px; border-left: 2px dashed #ccc; z-index: 0;">
+            </div>
+
+            <div class="position-relative mb-4">
+              <div class="position-absolute rounded-circle bg-secondary"
+                style="width: 10px; height: 10px; left: -21px; top: 6px; z-index: 1;"></div>
+              <h6 class="fw-bold mb-2" style="font-size: 16px;">Today</h6>
+              <div class="rounded-4 p-3 shadow-sm border" style="background-color: #f3f0ff; font-size: 14px;">Choose a
+                laptop for Sofia</div>
+            </div>
+            <div class="position-relative mb-4">
+              <div class="position-absolute rounded-circle bg-secondary"
+                style="width: 10px; height: 10px; left: -21px; top: 6px; z-index: 1;"></div>
+              <h6 class="fw-bold mb-2" style="font-size: 16px;">Day 3</h6>
+              <div class="rounded-4 p-3 shadow-sm border" style="background-color: #f3f0ff; font-size: 14px;">Deel ships
+                equipment to Spain
+              </div>
+            </div>
+            <div class="position-relative mb-2">
+              <div class="position-absolute rounded-circle bg-secondary"
+                style="width: 10px; height: 10px; left: -21px; top: 6px; z-index: 1;"></div>
+              <h6 class="fw-bold mb-2" style="font-size: 16px;">Hours later</h6>
+              <div class="rounded-4 p-3 shadow-sm border" style="background-color: #f3f0ff; font-size: 14px;">Sofia is
+                ready for her first day
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="pills-hire" role="tabpanel">
+          <!-- Large Screen -->
+          <div class="d-none d-md-block position-relative w-100 h-100">
+            <div class="position-absolute rounded-circle bg-white border border-2 border-secondary"
+              style="width: 12px; height: 12px; top: 0px; left: 0%; z-index: 1;"></div>
+            <div class="position-absolute rounded-circle bg-white border border-2 border-secondary"
+              style="width: 12px; height: 12px; top: 0px; left: 50%; transform: translateX(-50%); z-index: 1;">
+            </div>
+            <div class="position-absolute rounded-circle bg-white border border-2 border-secondary"
+              style="width: 12px; height: 12px; top: 0px; left: 100%; transform: translateX(-100%); z-index: 1;">
+            </div>
+
+            <h6 class="position-absolute fw-bold" style="top: 30px; left: 0%; font-size: 18px;">Today
+            </h6>
+            <h6 class="position-absolute fw-bold"
+              style="top: 30px; left: 50%; transform: translateX(-50%); font-size: 18px;">Minutes
+              later
+            </h6>
+            <h6 class="position-absolute fw-bold"
+              style="top: 30px; left: 100%; transform: translateX(-100%); font-size: 18px;">Same day
+            </h6>
+
+            <div class="position-absolute rounded-4 p-4 d-flex align-items-center text-start"
+              style="top: 80px; left: 0%; width: 30%; min-height: 120px; background-color: #fdf1d6;">
+              Decide to hire Sofia from Spain
+            </div>
+            <div class="position-absolute rounded-4 p-4 d-flex align-items-center justify-content-center text-center"
+              style="top: 80px; left: 50%; transform: translateX(-50%); width: 30%; min-height: 120px; background-color: #fdf1d6;">
+              Send Sofia a compliant local contract
+            </div>
+            <div class="position-absolute rounded-4 p-4 d-flex align-items-center justify-content-center text-center"
+              style="top: 80px; left: 100%; transform: translateX(-100%); width: 30%; min-height: 120px; background-color: #fdf1d6;">
+              Sofia starts onboarding in Deel
+            </div>
+
+          </div>
+
+          <!--  DEEL HIRE Mobile Screen -->
+
+          <div class="d-block d-md-none text-start position-relative ms-2 mt-2" style="padding-left: 20px;">
+            <div class="position-absolute h-100" style="left: 4px; top: 8px; border-left: 2px dashed #ccc; z-index: 0;">
+            </div>
+
+            <div class="position-relative mb-4">
+              <div class="position-absolute rounded-circle bg-secondary"
+                style="width: 10px; height: 10px; left: -21px; top: 6px; z-index: 1;"></div>
+              <h6 class="fw-bold mb-2" style="font-size: 16px;">Today</h6>
+              <div class="rounded-4 p-3 shadow-sm border" style="background-color: #fdf1d6; font-size: 14px;">Decide to
+                hire Sofia from Spain
+              </div>
+            </div>
+            <div class="position-relative mb-4">
+              <div class="position-absolute rounded-circle bg-secondary"
+                style="width: 10px; height: 10px; left: -21px; top: 6px; z-index: 1;"></div>
+              <h6 class="fw-bold mb-2" style="font-size: 16px;">Minutes later</h6>
+              <div class="rounded-4 p-3 shadow-sm border" style="background-color: #fdf1d6; font-size: 14px;">Send Sofia
+                a compliant local
+                contract</div>
+            </div>
+            <div class="position-relative mb-2">
+              <div class="position-absolute rounded-circle bg-secondary"
+                style="width: 10px; height: 10px; left: -21px; top: 6px; z-index: 1;"></div>
+              <h6 class="fw-bold mb-2" style="font-size: 16px;">Same day</h6>
+              <div class="rounded-4 p-3 shadow-sm border" style="background-color: #fdf1d6; font-size: 14px;">Sofia
+                starts onboarding in Deel
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.logo {
+    width: 100px;
+    margin-top: 0;
+    margin-right: 50px;
+}
+
+.logo:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.9;
+
+}
+
+.login-btn {
+    border: black;
+    border-color: black;
+}
+
+.icon span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background-color: black;
+    margin: 5px 0;
+    border-radius: 2px;
+}
+
+.close-icon {
+    display: none;
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+}
+
+.navbar-toggler.active .icon {
+     display: none;
+}
+
+.navbar-toggler.active .close-icon {
+    display: inline;
+}

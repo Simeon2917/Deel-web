@@ -1,0 +1,69 @@
+/* Card Container Defaults */
+.custom-card {
+  border-radius: 24px; /* Matches the rounded corners in the screenshot */
+  min-height: 650px;
+  border: none;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+/* Left Card Colors */
+.purple-bg {
+  background-color: #201547; /* Deep Deel Purple */
+}
+
+.highlight-text {
+  color: #a390e8; /* Lighter purple highlight */
+}
+
+/* Right Card Background settings */
+.image-bg {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* The Top Pill/Badge Link */
+.top-pill {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50px;
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.pill-icon {
+  background-color: #a390e8;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+/* Button Styling */
+.btn-purple-primary {
+  background-color: #533be5;
+  color: white;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-purple-primary:hover {
+  background-color: #432ec4;
+  color: white;
+}
+
+/* Navigation Dots for the slider */
+.nav-dot {
+  width: 8px;
+  height: 8px;
+  background-color: rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+}
+
+.nav-dot.active {
+  background-color: #ffffff;
+  transform: scale(1.2);
+}
